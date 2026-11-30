@@ -42,7 +42,7 @@ public class BookingFileReader {
     public int determinePricing(Owner owner) {
         List<String> lines = readAllLines();
         int numOfBookings = 0;
-        //String expected = owner.getOwnerName() + " " + owner.getPword();
+        //String expected = domain.owner.getOwnerName() + " " + domain.owner.getPword();
         //System.out.println("KERESETT: [" + expected + "]");
         String ownerPrefix = owner.getOwnerName() + " " + owner.getPword();
         for (String line : lines) {

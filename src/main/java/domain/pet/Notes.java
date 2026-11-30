@@ -25,7 +25,7 @@ public class Notes {
     /*
     public Note findByName(String name) {
         return Notes().stream()
-                .filter(service -> Note.getName().equalsIgnoreCase(name))
+                .filter(domain.service -> Note.getName().equalsIgnoreCase(name))
                 .findFirst()
                 .orElseThrow(() -> new IllegalArgumentException("Ismeretlen tulajdonságnév: " + name));
     }

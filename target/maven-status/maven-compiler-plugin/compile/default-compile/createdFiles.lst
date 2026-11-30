@@ -4,6 +4,7 @@ client\PetAdministrator.class
 domain\owner\Owner.class
 client\AskBookingDateTime.class
 domain\groomer\Groomer.class
+Main.class
 domain\ValidationUtils.class
 domain\groomer\Groomers.class
 domain\booking\BookingFileReader.class

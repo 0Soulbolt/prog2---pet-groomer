@@ -14,7 +14,7 @@ public class Services {
 /*
     public Service findByName(String name) {
         return AvailableServices().stream()
-                .filter(service -> AvailableServices().get().getServiceName().equalsIgnoreCase(name))
+                .filter(domain.service -> AvailableServices().get().getServiceName().equalsIgnoreCase(name))
                 .findFirst()
                 .orElseThrow(() -> new IllegalArgumentException("Ismeretlen szolgáltatás: " + name));
     }

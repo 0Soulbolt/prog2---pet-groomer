@@ -51,17 +51,17 @@ public class Booking {
     /*
     private double calculatePrice(int num) {
         if (num > 8) {
-            return FirstTimePricingStrategy.calculatePrice(services, pet, pet.getNotes(), groomer);
+            return FirstTimePricingStrategy.calculatePrice(services, domain.pet, domain.pet.getNotes(), domain.groomer);
         }
     }
 
      */
 
 /*
-    private static int calcDuration(List<Service> services, List<Note> notes, Pet pet) {
-        int total = pet.getBaseDuration();
+    private static int calcDuration(List<Service> services, List<Note> notes, Pet domain.pet) {
+        int total = domain.pet.getBaseDuration();
 
-        for (Service service : ServicePicker.selectedServices) {
+        for (Service domain.service : ServicePicker.selectedServices) {
             total += Service.getServiceDuration();
         }
 
@@ -69,7 +69,7 @@ public class Booking {
             total+= Note.getDurationExtra();
         }
 
-        total += pet.estimateExtraDuration();
+        total += domain.pet.estimateExtraDuration();
         return  total;
     }
     */

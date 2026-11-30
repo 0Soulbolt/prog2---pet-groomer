@@ -33,7 +33,7 @@ public abstract class Pet {
     public double getAge() { return age; }
     public double getWeight() { return weight; }
     public String getBreed() { return breed; }
-    //public String getOwner() { return owner; }
+    //public String getOwner() { return domain.owner; }
     public List<Note> getNotes() { return notes; }
 
     public abstract double calculateFeeMultiplier();

@@ -37,7 +37,7 @@ public class CreateBooking {
         ServicePicker servicePicker = new ServicePicker(scanner);
         List<Service> services = servicePicker.selectedServices;
 
-        BookingFileReader reader = new BookingFileReader("booking.txt");
+        BookingFileReader reader = new BookingFileReader("domain.booking.txt");
         int level = reader.determinePricing(owner);
         StrategySelector selector = new StrategySelector(allStrategies);
         PricingStrategy chosenStrategy = selector.select(level);

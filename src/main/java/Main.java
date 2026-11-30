@@ -1,10 +1,7 @@
 import client.CreateBooking;
-import client.Login;
 import domain.booking.Booking;
 import domain.booking.BookingFileReader;
 import domain.booking.BookingFileWriter;
-
-import java.util.Scanner;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.

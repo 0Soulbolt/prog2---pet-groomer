@@ -1,4 +1,4 @@
-# prog2---pet-groomer
+# prog2---domain.pet-domain.groomer
 
 # Kisállat-kozmetika Foglalási Rendszer
 
